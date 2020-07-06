@@ -1,0 +1,3 @@
+# Flujo de carga óptimo distribuido a través del método ADMM con pasaje de mensajes
+
+[Informe](https://iie.fing.edu.uy/~gbelcredi/hpc/informe.pdf)
